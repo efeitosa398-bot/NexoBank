@@ -69,13 +69,15 @@ Durante o desenvolvimento foram utilizados:
 
 1. Clone o repositório:
    
-   git clone URL_DO_SEU_REPOSITORIO
+   git clone
 
-2. Entre na pasta do projeto:
+   https://github.com/efeitosa398-bot/NexoBank
+
+3. Entre na pasta do projeto:
    
    cd NexoBank
 
-3. Execute a aplicação:
+4. Execute a aplicação:
    
    python main.py
 
